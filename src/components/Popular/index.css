@@ -1,0 +1,51 @@
+.popular-container {
+  min-height: 100vh;
+  background-color: #131313;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-content {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.popular-movies-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.popular-movie-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+@media screen and (max-width: 992px) {
+  .popular-movies-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .popular-content {
+    padding: 16px;
+  }
+
+  .popular-movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .popular-movie-img {
+    height: 160px;
+  }
+}

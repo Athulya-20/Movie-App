@@ -1,0 +1,120 @@
+.home-container {
+  min-height: 100vh;
+  background-color: #131313;
+  color: #ffffff;
+}
+
+.hero-banner {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-overlay {
+  width: 100%;
+  background: linear-gradient(180deg, rgba(19, 19, 19, 0.1) 0%, #131313 100%);
+  padding: 64px 32px 48px 32px;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 42px;
+  margin: 0 0 12px 0;
+}
+
+.hero-overview {
+  max-width: 560px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #e2e8f0;
+  margin: 0 0 24px 0;
+}
+
+.play-link {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #171f46;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 4px;
+}
+
+.movies-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 32px;
+}
+
+.section-heading {
+  font-size: 22px;
+  margin: 0 0 16px 0;
+}
+
+.loader-container {
+  min-height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-container {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  background-color: #0d0d0d;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.failure-img {
+  width: 240px;
+  max-width: 100%;
+}
+
+.failure-text {
+  color: #ffffff;
+  margin: 0;
+}
+
+.retry-btn {
+  background-color: #ffffff;
+  color: #171f46;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .hero-banner {
+    min-height: 340px;
+  }
+
+  .hero-overlay {
+    padding: 48px 16px 32px 16px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-overview {
+    font-size: 14px;
+  }
+
+  .movies-section {
+    padding: 16px;
+  }
+}

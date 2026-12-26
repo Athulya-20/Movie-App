@@ -1,0 +1,27 @@
+.slick-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.slick-item {
+  padding: 0 8px;
+  display: block;
+}
+
+.carousel-movie-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .carousel-movie-img {
+    height: 120px;
+  }
+}

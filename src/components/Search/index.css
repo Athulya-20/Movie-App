@@ -1,0 +1,72 @@
+.search-route-container {
+  min-height: 100vh;
+  background-color: #131313;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.search-content {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.search-results-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.search-movie-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.no-movies-container {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.no-movies-img {
+  width: 300px;
+  max-width: 100%;
+}
+
+.no-movies-text {
+  font-size: 18px;
+  color: #e2e8f0;
+  margin: 0;
+}
+
+@media screen and (max-width: 992px) {
+  .search-results-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .search-content {
+    padding: 16px;
+  }
+
+  .search-results-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .search-movie-img {
+    height: 160px;
+  }
+}
